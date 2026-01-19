@@ -1,0 +1,10 @@
+.main{
+  margin: 100px 50px 100px 50px;
+}
+#btn{
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 3px 10px 3px 10px;
+  color: black;
+  background-color: green;
+}
